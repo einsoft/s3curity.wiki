@@ -1,5 +1,8 @@
-Welcome to the s3curity wiki!
+# Wiki projeto s3curity
 
-Links úteis:
+1 - Fluxo para iniciar uma contribuição ao projeto
+2 - Como enviar a contribuição após terminar as tarefas
+
+# Links úteis:
 
 [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
