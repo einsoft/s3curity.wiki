@@ -13,7 +13,8 @@ Clique em uma das tarefas para visualizar os detalhes:
 1 - Escolha seu usuário na opção "assignees"  
 2 - Escolha a opção "create a branch..."  
   
-Confirme as opções para criação de uma nova Branch (você pode mudar o nome, caso ache necessário):  
-  
+Confirme as opções para criação de uma nova Branch:  
 ![chrome_iMiIcT2NIn](https://github.com/user-attachments/assets/3175c360-850d-4c86-9701-1a4661c25edd)
   
+Você pode mudar o nome, caso ache necessário:  
+![chrome_BYAcXIQv2K](https://github.com/user-attachments/assets/697a7d85-3914-4e06-b872-cea30f9c0af8)
