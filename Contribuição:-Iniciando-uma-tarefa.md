@@ -1,6 +1,6 @@
 Dentro do repositório, clique na aba issues:  
   
-![image](https://github.com/user-attachments/assets/5108d9d9-c947-474e-9300-d233dd198795)
+![image](https://github.com/user-attachments/assets/5108d9d9-c947-474e-9300-d233dd198795)  
   
 Você verá a lista de tarefas pendentes:  
   
@@ -18,3 +18,7 @@ Confirme as opções para criação de uma nova Branch:
   
 Você pode mudar o nome, caso ache necessário:  
 ![chrome_BYAcXIQv2K](https://github.com/user-attachments/assets/697a7d85-3914-4e06-b872-cea30f9c0af8)
+  
+Depois, basta mudar para branch criada no seu editor e fazer as modificações:  
+![Code_ua5p911ona](https://github.com/user-attachments/assets/0fb07116-142a-47da-b7e2-27c0ae8cadfd)
+  
